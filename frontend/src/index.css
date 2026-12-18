@@ -1,0 +1,37 @@
+/* Global styles. Theme: green, white and light grey. */
+:root {
+  --green-dark: #1b5e20;
+  --green: #2e7d32;
+  --green-light: #e8f5e9;
+  --grey-light: #f5f6f7;
+  --text-dark: #263238;
+}
+
+body {
+  background-color: var(--grey-light);
+  color: var(--text-dark);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.btn-green {
+  background-color: var(--green);
+  border-color: var(--green);
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.btn-green:hover {
+  background-color: var(--green-dark);
+  border-color: var(--green-dark);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
